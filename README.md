@@ -1,5 +1,14 @@
 # vector-tile
 
+> [!IMPORTANT]
+> **This repository is archived.** The library moved to the [flyXC monorepo](https://github.com/vicb/flyXC/tree/master/libs/vector-tile) and is published as [`@flyxc/vector-tile`](https://www.npmjs.com/package/@flyxc/vector-tile) (from version 1.3.0). The `mapbox-vector-tile` npm package is deprecated.
+>
+> ```sh
+> npm uninstall mapbox-vector-tile && npm install @flyxc/vector-tile
+> ```
+>
+> The API is compatible: replace the `mapbox-vector-tile` imports with `@flyxc/vector-tile`. See the [changelog](https://github.com/vicb/flyXC/blob/master/libs/vector-tile/CHANGELOG.md).
+
 This library reads [Mapbox Vector Tiles](https://github.com/mapbox/vector-tile-spec) and allows access to layers and features.
 
 It is based on [`@mapbox/vector-tile`](https://www.npmjs.com/package/@mapbox/vector-tile) with the following improvements:
